@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>PASTELARIA — Cardápio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="imglogo.jpeg" alt="imglogo" class="imglogo">
+        <h1 class="sr-only">Alvo digital-cardapio</h1>
+      </div>
+
+      <div class="search-wrap">
+        <label for="search" class="sr-only"></label>
+        <input id="search" type="search" placeholder="Buscar por 'carne seca', 'chocolate'..."
+          aria-label="Buscar no cardápio">
+      </div>
+
+      <nav class="filters" aria-label="Filtros do cardápio">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="salgados">Pastéis Salgados</button>
+        <button class="filter-btn" data-filter="doces">Pastéis Doces</button>
+        <button class="filter-btn" data-filter="especiais">Especiais</button>
+        <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+        <button class="filter-btn" data-filter="porcoes">Porções</button>
+        <button class="filter-btn" data-filter="tapiocas">Tapiocas</button>
+      </nav>
+
+
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="suggestion-banner" aria-live="polite">
+      <p id="suggestionText" class="suggestion-text" hidden></p>
+    </section>
+
+    <section class="categories" aria-label="Cardápio por categorias">
+
+      <!-- PASTÉIS SALGADOS -->
+      <div class="category" data-category="salgados">
+        <h2>Pastéis Salgados</h2>
+        <div class="grid products-grid" id="productsGrid-salgados">
+
+          <article class="product" data-type="salgado" data-tags="carne seca" data-popular="true">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.-HTQinh2wE5jxR_d9qF9GAHaFF?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel de Carne Seca">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Carne Seca</h3>
+              <p class="product-desc">Carne seca desfiada, Cebola, Queijo coalho. <br><span class="allergens">Contém
+                  glúten, lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,90</span>
+                <div class="qty-wrap">
+                  <label for="qty-s1" class="sr-only">Quantidade</label>
+                  <input id="qty-s1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="s1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-type="salgado" data-tags="frango" data-popular="false">
+            <img src="https://receitason.com/wp-content/uploads/2023/03/pastel-de-frango-com-queijo-e-milho.jpg"
+              alt="Pastel de Frango">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Frango com Catupiry</h3>
+              <p class="product-desc">Frango desfiado, Catupiry, Ervas. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 11,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-s2" class="sr-only">Quantidade</label>
+                  <input id="qty-s2" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="s2">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-type="salgado" data-tags="Calabresa com queijo" data-popular="false">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.Cog1cy1joSg5GFRyxW3EuwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel de Calabresa com queijo">
+            <div class="product-body">
+              <h3 class="product-name">Calabresa com queijo </h3>
+              <p class="product-desc">Calabresa, Queijo, Ervas. <br><span class="allergens">Contém glúten,lactose</span>
+              </p>
+              <div class="product-meta">
+                <span class="price">R$ 11,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-s3" class="sr-only">Quantidade</label>
+                  <input id="qty-s3" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="s3">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="salgado" data-tags="Presunto e queijo" data-popular="false">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-s/14/5c/5c/bf/pastel-misto.jpg"
+              alt="Pastel de Presunto e queijo">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Presunto e Queijo</h3>
+              <p class="product-desc">Presunto, Queijo, Ervas. <br><span class="allergens">Contém glúten, lactose</span>
+              </p>
+              <div class="product-meta">
+                <span class="price">R$ 11,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-s4" class="sr-only">Quantidade</label>
+                  <input id="qty-s4" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="s4">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="salgado" data-tags="Carne Moida Com Queijo" data-popular="false">
+            <img src="https://i.ytimg.com/vi/5m1Q2Fe4qxc/maxresdefault.jpg" alt="Pastel de Carne Moida Com Queijo">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Carne moida Com Queijo</h3>
+              <p class="product-desc">Carne, Moida, Queijo, Ervas. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 11,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-s5" class="sr-only">Quantidade</label>
+                  <input id="qty-s5" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="s5">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="salgado" data-tags="Pastel de Camarão com Requeijão" data-popular="false">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.oW25GdHS-sG2QKKG3WQMoQHaER?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel de Camarão com Requeijão">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Camarão com Requeijão</h3>
+              <p class="product-desc">Camarão, Requeijão, ervas. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 13,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-s6" class="sr-only">Quantidade</label>
+                  <input id="qty-s6" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="s6">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+        </div>
+      </div>
+
+      <!-- PASTÉIS DOCES -->
+      <div class="category" data-category="doces">
+        <h2>Pastéis Doces</h2>
+        <div class="grid products-grid" id="productsGrid-doces">
+
+          <article class="product" data-type="doce" data-tags="chocolate" data-popular="true">
+            <img src=https://receitasdepesos.com.br/wp-content/uploads/2023/08/shutterstock_1483679684-980x400.jpg
+              alt="Pastel de Chocolate">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Chocolate</h3>
+              <p class="product-desc">Chocolate derretido, cobertura de granulado. <br><span class="allergens">Contém
+                  glúten, lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 10,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-d1" class="sr-only">Quantidade</label>
+                  <input id="qty-d1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="d1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-type="doce" data-tags="Pastel de Chocolate Branco " data-popular="true">
+            <img
+              src="https://thumb-cdn.soluall.net/prod/shp_products/sp1280fw/4d86cbad-bb90-489f-aacd-9ec1956af926/ecaf7e64-1657-4ffc-8438-41931b3abddd.jpg"
+              alt="Pastel de Chocolate Branco">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Chocolate Branco</h3>
+              <p class="product-desc">Chocolate Branco derretido. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 10,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-d2" class="sr-only">Quantidade</label>
+                  <input id="qty-d2" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="d2">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="doce" data-tags="Pastel de Nutella com Banana" data-popular="true">
+            <img
+              src="https://vejario.abril.com.br/wp-content/uploads/2016/11/bar-do-adao-pastel-de-banana-com-nutella-2.jpeg?quality=70&strip=info&w=919"
+              alt="Pastel de Nutella com Banana">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Nutella com Banana</h3>
+              <p class="product-desc">Nutella, Bananas cortadas . <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-d3" class="sr-only">Quantidade</label>
+                  <input id="qty-d3" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="d3">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="product" data-type="doce" data-tags="chocolate" data-popular="true">
+            <img src="https://i.ytimg.com/vi/5m1Q2Fe4qxc/maxresdefault.jpg" alt="Pastel de Chocolate">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Chocolate</h3>
+              <p class="product-desc">Chocolate derretido, cobertura de granulado. <br><span class="allergens">Contém
+                  glúten, lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 10,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-d4" class="sr-only">Quantidade</label>
+                  <input id="qty-d4" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="d4">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="product" data-type="doce" data-tags="chocolate" data-popular="true">
+            <img src="https://i.ytimg.com/vi/5m1Q2Fe4qxc/maxresdefault.jpg" alt="Pastel de Chocolate">
+            <div class="product-body">
+              <h3 class="product-name">Pastel de Chocolate</h3>
+              <p class="product-desc">Chocolate derretido, cobertura de granulado. <br><span class="allergens">Contém
+                  glúten, lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 10,50</span>
+                <div class="qty-wrap">
+                  <label for="qty-d5" class="sr-only">Quantidade</label>
+                  <input id="qty-d5" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="d5">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- PASTÉIS ESPECIAIS -->
+      <div class="category" data-category="especiais">
+        <h2>Pastéis Especiais</h2>
+        <div class="grid products-grid" id="productsGrid-especiais">
+
+          <article class="product" data-type="especial" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel Especial">
+            <div class="product-body">
+              <h3 class="product-name">Pastel Especial</h3>
+              <p class="product-desc">Queijo premium, presunto artesanal. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 15,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-e1" class="sr-only">Quantidade</label>
+                  <input id="qty-e1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="e1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-type="especial" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel Especial">
+            <div class="product-body">
+              <h3 class="product-name">Pastel Especial</h3>
+              <p class="product-desc">Queijo premium, presunto artesanal. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 15,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-e1" class="sr-only">Quantidade</label>
+                  <input id="qty-e1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="e1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="especial" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel Especial">
+            <div class="product-body">
+              <h3 class="product-name">Pastel Especial</h3>
+              <p class="product-desc">Queijo premium, presunto artesanal. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 15,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-e2" class="sr-only">Quantidade</label>
+                  <input id="qty-e2" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="e2">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="product" data-type="especial" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel Especial">
+            <div class="product-body">
+              <h3 class="product-name">Pastel Especial</h3>
+              <p class="product-desc">Queijo premium, presunto artesanal. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 15,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-e3" class="sr-only">Quantidade</label>
+                  <input id="qty-e3" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="e3">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="product" data-type="especial" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Pastel Especial">
+            <div class="product-body">
+              <h3 class="product-name">Pastel Especial</h3>
+              <p class="product-desc">Queijo premium, presunto artesanal. <br><span class="allergens">Contém glúten,
+                  lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 15,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-e4" class="sr-only">Quantidade</label>
+                  <input id="qty-e4" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="e4">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- PORÇÕES -->
+      <div class="category" data-category="porcoes">
+        <h2>Porções</h2>
+        <div class="grid products-grid" id="productsGrid-porcoes">
+
+          <article class="product" data-type="porcao" data-tags="batata" data-popular="true">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.myFCBntYHoFKy2OYwa8pXwHaGQ?rs=1&pid=ImgDetMain&o=7&rm=3">
+            <div class="product-body">
+              <h3 class="product-name">Porção de Batata Frita</h3>
+              <p class="product-desc">Batata frita crocante, sal a gosto. <br><span class="allergens">Contém
+                  glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 8,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-pc1" class="sr-only">Quantidade</label>
+                  <input id="qty-pc1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="pc1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="porcao" data-tags="batata grande" data-popular="true">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.myFCBntYHoFKy2OYwa8pXwHaGQ?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Porção de Batata Grande">
+            <div class="product-body">
+              <h3 class="product-name">Porção de Batata Frita (Grande)</h3>
+              <p class="product-desc">Batata frita crocante, sal a gosto. <br><span class="allergens">Contém
+                  glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 23,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-pc2" class="sr-only">Quantidade</label>
+                  <input id="qty-pc2" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="pc2">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="porcao" data-tags="Cheddar e Bacon" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.0awePAylWwVaRsNe44PfwQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Porção de Batata">
+            <div class="product-body">
+              <h3 class="product-name">Porção de Batata Frita com Cheddar e Bacon</h3>
+              <p class="product-desc">Batata frita crocante, Cheddar e Bacon, sal a gosto. <br><span
+                  class="allergens">Contém glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 30,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-pc3" class="sr-only">Quantidade</label>
+                  <input id="qty-pc3" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="pc3">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="porcao" data-tags="batata" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Porção de Batata">
+            <div class="product-body">
+              <h3 class="product-name">Porção de Batata Frita</h3>
+              <p class="product-desc">Batata frita crocante, sal a gosto. <br><span class="allergens">Contém
+                  glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 8,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-pc4" class="sr-only">Quantidade</label>
+                  <input id="qty-pc4" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="pc4">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="porcao" data-tags="batata" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Porção de Batata">
+            <div class="product-body">
+              <h3 class="product-name">Porção de Batata Frita</h3>
+              <p class="product-desc">Batata frita crocante, sal a gosto. <br><span class="allergens">Contém
+                  glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 8,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-pc5" class="sr-only">Quantidade</label>
+                  <input id="qty-pc5" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="pc5">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- TAPIOCAS -->
+      <div class="category" data-category="tapiocas">
+        <h2>Tapiocas</h2>
+        <div class="grid products-grid" id="productsGrid-tapiocas">
+
+          <article class="product" data-type="tapioca" data-tags="queijo" data-popular="true">
+            <img src="https://i.pinimg.com/originals/38/6b/ca/386bca046225b87306147b3a986990db.jpg"
+              alt="Tapioca de Presunto e Queijo e tomate cereja ">
+            <div class="product-body">
+              <h3 class="product-name">Tapioca de Queijo e Tomate Cereja </h3>
+              <p class="product-desc">Queijo, orégano, manteiga. <br><span class="allergens">Contém lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-t1" class="sr-only">Quantidade</label>
+                  <input id="qty-t1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="t1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-type="tapioca" data-tags="Nutella e Morango" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.m_D8bg2ILKefO4r33ESecAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Tapioca de Nutella">
+            <div class="product-body">
+              <h3 class="product-name">Tapioca de Nutella e Morango</h3>
+              <p class="product-desc">Nutella, Morango, manteiga. <br><span class="allergens">Contém lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-t1" class="sr-only">Quantidade</label>
+                  <input id="qty-t1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="t1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="tapioca" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Tapioca de Queijo">
+            <div class="product-body">
+              <h3 class="product-name">Tapioca de Queijo</h3>
+              <p class="product-desc">Queijo, orégano, manteiga. <br><span class="allergens">Contém lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-t2" class="sr-only">Quantidade</label>
+                  <input id="qty-t2" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="t2">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="product" data-type="tapioca" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Tapioca de Queijo">
+            <div class="product-body">
+              <h3 class="product-name">Tapioca de Queijo</h3>
+              <p class="product-desc">Queijo, orégano, manteiga. <br><span class="allergens">Contém lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-t3" class="sr-only">Quantidade</label>
+                  <input id="qty-t3" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="t3">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="product" data-type="tapioca" data-tags="queijo" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qPCkdPXqj5QLbzG2udpbZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Tapioca de Queijo">
+            <div class="product-body">
+              <h3 class="product-name">Tapioca de Queijo</h3>
+              <p class="product-desc">Queijo, orégano, manteiga. <br><span class="allergens">Contém lactose</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-t4" class="sr-only">Quantidade</label>
+                  <input id="qty-t4" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="t4">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+
+
+        </div>
+      </div>
+
+      <!-- BEBIDAS -->
+      <div class="category" data-category="bebidas">
+        <h2>Bebidas</h2>
+        <div class="grid products-grid" id="productsGrid-bebidas">
+
+          <article class="product" data-type="bebida" data-tags="caldo de cana" data-popular="true">
+            <img src="https://th.bing.com/th/id/OIP.BZ4WYXVF94eFUoMLywFzqgHaER?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+            <div class="product-body">
+              <h3 class="product-name">Caldo de Cana</h3>
+              <p class="product-desc">Cana fresca e gelada.<br><span class="allergens">Sem glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 10,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-b1" class="sr-only">Quantidade</label>
+                  <input id="qty-b1" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="b1">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-type="bebida" data-tags="Coca-Cola 2L" data-popular="true">
+            <img src="https://th.bing.com/th/id/R.6069832cdf9f54a6c2130df8046f13cc?rik=ntoGPxWwGNpw9g&pid=ImgRaw&r=0"
+              alt="Coca-Cola 2L">
+            <div class="product-body">
+              <h3 class="product-name">Coca-Cola </h3>
+              <p class="product-desc">Coca-Cola 2L gelada. <br><span class="allergens">Sem glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 12,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-b2" class="sr-only">Quantidade</label>
+                  <input id="qty-b2" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="b2">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-type="bebida" data-tags="Suco Del Valle Frut Sabor Uva" data-popular="true">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.oX0wTS6KhKaKFTapzmfKKAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Suco Del Valle Frut Sabor Uva">
+            <div class="product-body">
+              <h3 class="product-name">Suco Del Valle Frut Sabor Uva</h3>
+              <p class="product-desc">Suco Del Valle Frut Sabor Uva gelado 1L. <br><span class="allergens">Sem
+                  glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 8,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-b3" class="sr-only">Quantidade</label>
+                  <input id="qty-b3" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="b3">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="product" data-type="bebida" data-tags="caldo de cana" data-popular="true">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.Hpj9e2yfoxz403kv5NISgQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+              alt="Caldo de Cana">
+            <div class="product-body">
+              <h3 class="product-name">Caldo de Cana</h3>
+              <p class="product-desc">Cana fresca e gelada. <br><span class="allergens">Sem glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 6,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-b4" class="sr-only">Quantidade</label>
+                  <input id="qty-b4" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="b4">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="product" data-type="bebida" data-tags="caldo de cana" data-popular="true">
+            <img src="https://ibassets.com.br/ib.item.image.large/l-4be383dd95ce44f594b61e2f7e563bb4.jpeg"
+              alt="Caldo de Cana">
+            <div class="product-body">
+              <h3 class="product-name">Caldo de Cana</h3>
+              <p class="product-desc">Cana fresca e gelada. <br><span class="allergens">Sem glúten</span></p>
+              <div class="product-meta">
+                <span class="price">R$ 6,00</span>
+                <div class="qty-wrap">
+                  <label for="qty-b5" class="sr-only">Quantidade</label>
+                  <input id="qty-b5" type="number" min="1" value="1" class="qty-input">
+                </div>
+              </div>
+              <div class="product-actions">
+                <button class="add-cart-btn" data-product-id="b5">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+  <!-- Botão flutuante para abrir carrinho -->
+
+  <button id="openCartBtn" class="open-cart" aria-label="Abrir sacola">🛍️ <span id="cartCount">0</span></button>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
